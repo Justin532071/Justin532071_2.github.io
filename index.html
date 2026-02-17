@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel='stylesheet' href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <html lang='en'>
+
+<head>
+  <meta charset='utf-8' />
+  <meta name='viewport' content='width=device-width, initial-scale=1' />
+  <!-- Mapbox JS API !-->
+  <script src="https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.js"></script>
+  <!-- Mapbox CSS!-->
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.css" rel="stylesheet">
+  <!-- Google Font!-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">   
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>   
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Lusitana:wght@400;700&display=swap" rel="stylesheet">
+</head>
+  
+<body>
+<script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.1.0/mapbox-gl-geocoder.min.js"></script>
+<link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.1.0/mapbox-gl-geocoder.css" type="text/css">
+  
+<body>
+<script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.1.0/mapbox-gl-geocoder.min.js"></script>
+<link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.1.0/mapbox-gl-geocoder.css" type="text/css">
+
+<div id='console'>
+  <h1>Edinburgh Food Finder</h1>
+  
+  <div id='filters'>
+    <p style="margin: 0 0 8px 0; font-size: 13px; color: #666;">Filter by Category:</p>
+    <div class="filter-group">
+      <label class="radio-container">
+        <input id="all" type="radio" name="toggle" value="all" checked="checked">
+        <span class="label-text">All Cuisines</span>
+      </label>
+    </div>
+
+    <div class="category-group">
+      <label class="radio-container"><input type="radio" name="toggle" value="indian"><span class="label-text">Indian</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="chinese"><span class="label-text">Chinese</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="italian"><span class="label-text">Italian</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="scottish"><span class="label-text">Scottish</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="spanish"><span class="label-text">Spanish</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="portuguese"><span class="label-text">Portu.</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="mexican"><span class="label-text">Mexican</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="thai"><span class="label-text">Thai</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="french"><span class="label-text">French</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="japanese"><span class="label-text">Japanese</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="seafood"><span class="label-text">Seafood</span></label>
+      <label class="radio-container"><input type="radio" name="toggle" value="pizza"><span class="label-text">Pizza</span></label>
+    </div>
+  </div>
+</div>
+
+<div id="restaurant-detail-panel" class="side-panel">
+  <button class="close-side-btn" onclick="closeSidebar()">×</button>
+  <div id="side-info">
+    <p style="color:#999; margin-top:50px; text-align:center;">Select a restaurant on the map.</p>
+  </div>
+</div>
+
+<div id='map'></div>
+    <script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>

@@ -1,0 +1,36 @@
+body { margin: 0; padding: 0; font-family: 'Lusitana', serif; color: #333; }
+#map { position: absolute; top: 0; bottom: 0; width: 100%; }
+
+#console {
+  position: absolute; width: 320px; margin: 10px; padding: 20px;
+  background-color: rgba(255, 255, 255, 0.95); z-index: 1;
+  border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+h1 { font-family: 'DM Serif Display', serif; font-size: 22px; margin: 0 0 10px 0; }
+
+.category-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 10px;
+  max-height: 250px; /* 避免選單太長 */
+  overflow-y: auto;
+}
+
+.radio-container { display: flex; align-items: center; cursor: pointer; padding: 2px 0; }
+.radio-container input { margin-right: 6px; cursor: pointer; }
+.label-text { font-size: 12px; }
+
+.side-panel {
+  position: fixed; right: 0; top: 0; width: 0; height: 100%;
+  background: white; z-index: 3; box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+  transition: 0.4s ease; overflow-x: hidden;
+}
+#side-info { padding: 60px 30px; width: 300px; }
+.close-side-btn { position: absolute; top: 15px; right: 20px; font-size: 30px; border: none; background: none; cursor: pointer; }
+
+.google-btn {
+  display: block; text-align: center; background: #333; color: white; 
+  padding: 12px; text-decoration: none; border-radius: 6px; margin-top: 25px; font-size: 14px;
+}
